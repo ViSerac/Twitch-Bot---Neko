@@ -1,0 +1,28 @@
+# Secrets / local config
+.env
+tokens.json
+twitch_refresh.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Logs
+*.log
+*.log.*
+logs/
+
+# Runtime data (created by the bot while running)
+data/runtime/
+backups/
+neko-images/
+chatters-messages/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
